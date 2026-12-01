@@ -1,6 +1,6 @@
 # TEAM
 
-Tên nhóm: ThanhBinh (làm cá nhân)
+Tên nhóm: ThanhBinh
 
 | Họ tên | Mã học viên |
 |---|---|
