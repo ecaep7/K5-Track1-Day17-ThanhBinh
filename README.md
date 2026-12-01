@@ -102,9 +102,9 @@ Dựa trên 1 cuộc phỏng vấn (transcript: `interview/2A202603709-transcrip
 
 | AI đã giúp gì | Ai dùng | Điểm sai / hời hợt | Mình đã tự sửa thế nào |
 |---|---|---|---|
-| Claude soạn nháp Problem Hypothesis (Chặng 1): capability, actor, JTBD, pain A/B, evidence map | Bình | (điền) | (điền) |
+| Claude soạn nháp Problem Hypothesis (Chặng 1): capability, actor, JTBD, pain A/B, evidence map | Bình | Bản nháp đặt pain ở bước kiểm tra bài trước khi nộp, chưa tính tới việc học viên có thể vướng ngay từ bước hiểu đề | Giữ thêm giả thuyết cạnh tranh B và dùng phỏng vấn thật để kiểm tra; kết quả phỏng vấn đã bác bỏ A |
 | Claude soạn nháp Big 3, Conversation Guide và phiếu phỏng vấn (Chặng 2) | Bình | Bản đầu dùng phiếu tự điền, không hỏi đào sâu được | Chuyển sang phỏng vấn trực tiếp có ghi âm |
 | Claude dựng khung repo, README, tách transcript khỏi phần tóm tắt | Bình | Bản tóm tắt AI kèm transcript gốc đọc sai bối cảnh ("đêm muộn" thay vì "trong buổi học") | Chỉ giữ lời thoại gốc làm transcript, bỏ phần tóm tắt AI |
 | Claude soạn Insight Summary và nháp Reflection từ transcript | Bình | Dễ kết luận quá mức từ 1 cuộc phỏng vấn | Ghi rõ "bác bỏ trong trường hợp này", không kết luận validated; tự đọc lại và chỉnh reflection theo trải nghiệm của mình |
 
-Phần phỏng vấn, ghi âm, transcript, insight và reflection do mình tự làm. Không dùng AI để tạo câu trả lời của người được phỏng vấn.
+Phần phỏng vấn và ghi âm do mình tự làm. Transcript tạo bằng công cụ chuyển giọng nói thành chữ, giữ nguyên lời. Không dùng AI để tạo câu trả lời của người được phỏng vấn.
